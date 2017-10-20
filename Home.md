@@ -38,7 +38,7 @@
             cell: "cell",
             repeatitems: true
         },
-        pager: "#pagerSResults",
+        pager: "#kashpager",
         gridComplete: function () {
             $("tr.jqgrow:odd").css("background", "white");
             $("tr.jqgrow:even").css("background", "white");
